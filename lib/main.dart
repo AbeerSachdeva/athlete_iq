@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'community.dart';
+import 'rehab/rehab_app.dart';
 
 import 'package:flutter/material.dart';
 
@@ -10,7 +10,7 @@ import 'brand_logo.dart';
 import 'training_camera.dart';
 import 'performance_ui.dart';
 
-void main() => runApp(const CommunityApp());
+void main() => runApp(const RehabApp());
 const navy = Color(0xFFF0F3F0);
 const blue = Color(0xFF65B7FF);
 const cyan = Color(0xFFC9F76B);

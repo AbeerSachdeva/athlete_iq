@@ -1,3 +1,24 @@
+# AthleteIQ — AI rehab coach
+
+Prop your phone up, do your rehab exercise, and the app tracks your body with on-device machine learning
+(MediaPipe BlazePose, 33 body landmarks) and tells you whether your joint angles and posture are correct.
+
+**Core feature (`lib/rehab/`)**
+- `pose.dart` – landmark model and angle maths. `exercises.dart` – exercise library with target angles and form rules.
+- `coach_engine.dart` – rep counting, range-of-motion and tempo checks, form cues, scoring (pure Dart, unit-tested).
+- `pose_source_web.dart` + `web/pose_bridge.js` – browser camera + pose model. Video never leaves the device.
+- `session_page.dart` – setup, live skeleton overlay with voice cues, rest timer, pain check, summary.
+
+**Around it:** onboarding and personalised plan, exercise library with how-to steps, progress charts and streaks,
+pain tracking, voice coaching, athlete community, privacy and safety info. Data is stored locally on the device.
+
+Run: `flutter run -d chrome` (camera needs https or localhost). Live tracking is web-only for now; native
+Android/iOS needs a pose plugin behind the same `PoseSource` interface.
+
+Not medical advice. Thresholds are general starting points and should be reviewed by a physiotherapist.
+
+---
+
 # Athlete community — working title pending
 
 A Flutter community app for athletes to talk about training, share the difficult days, and celebrate progress.
